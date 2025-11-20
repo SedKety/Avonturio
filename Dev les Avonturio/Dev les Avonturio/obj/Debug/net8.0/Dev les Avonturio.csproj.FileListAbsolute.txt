@@ -1,0 +1,14 @@
+C:\Users\nobem\source\repos\Dev les Avonturio\Dev les Avonturio\bin\Debug\net8.0\Dev les Avonturio.exe
+C:\Users\nobem\source\repos\Dev les Avonturio\Dev les Avonturio\bin\Debug\net8.0\Dev les Avonturio.deps.json
+C:\Users\nobem\source\repos\Dev les Avonturio\Dev les Avonturio\bin\Debug\net8.0\Dev les Avonturio.runtimeconfig.json
+C:\Users\nobem\source\repos\Dev les Avonturio\Dev les Avonturio\bin\Debug\net8.0\Dev les Avonturio.dll
+C:\Users\nobem\source\repos\Dev les Avonturio\Dev les Avonturio\bin\Debug\net8.0\Dev les Avonturio.pdb
+C:\Users\nobem\source\repos\Dev les Avonturio\Dev les Avonturio\obj\Debug\net8.0\Dev les Avonturio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nobem\source\repos\Dev les Avonturio\Dev les Avonturio\obj\Debug\net8.0\Dev les Avonturio.AssemblyInfoInputs.cache
+C:\Users\nobem\source\repos\Dev les Avonturio\Dev les Avonturio\obj\Debug\net8.0\Dev les Avonturio.AssemblyInfo.cs
+C:\Users\nobem\source\repos\Dev les Avonturio\Dev les Avonturio\obj\Debug\net8.0\Dev les Avonturio.csproj.CoreCompileInputs.cache
+C:\Users\nobem\source\repos\Dev les Avonturio\Dev les Avonturio\obj\Debug\net8.0\Dev les Avonturio.dll
+C:\Users\nobem\source\repos\Dev les Avonturio\Dev les Avonturio\obj\Debug\net8.0\refint\Dev les Avonturio.dll
+C:\Users\nobem\source\repos\Dev les Avonturio\Dev les Avonturio\obj\Debug\net8.0\Dev les Avonturio.pdb
+C:\Users\nobem\source\repos\Dev les Avonturio\Dev les Avonturio\obj\Debug\net8.0\Dev les Avonturio.genruntimeconfig.cache
+C:\Users\nobem\source\repos\Dev les Avonturio\Dev les Avonturio\obj\Debug\net8.0\ref\Dev les Avonturio.dll

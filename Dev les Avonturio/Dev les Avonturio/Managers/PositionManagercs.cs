@@ -1,0 +1,18 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Dev_les_Avonturio.Managers
+{
+    public struct landMark
+    {
+        public string landMarkName;
+        public int energyCost;
+    }
+    static class PositionManagercs
+    {
+
+    }
+}
